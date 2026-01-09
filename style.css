@@ -71,6 +71,9 @@ nav .menu a{
 .banner .banner-content span{
     color: green;
 }
+.banner-content p{
+    color: white;
+}
 .banner .banner-btn{
     display: flex;
     justify-content: space-between;
@@ -99,4 +102,35 @@ nav .menu a{
     width: 16px;
     height: auto;
 }
+
+.Notes{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    border-radius: 5px;
+    border: 1px solid white;
+    padding-top: 40px;
+}
+.Notes .card-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    border: 1px solid white;
+    border-radius: 10px;
+    padding-top: 60px;
+    padding-bottom: 60px;
+    
+}
+.card-container img{
+    background-color: red;
+    border-radius: 50%;
+    margin-bottom: 12px;
+}
+.Notes h1{
+    padding-bottom: 40px;
+    gap: 16px;
+}
+
+
 
