@@ -127,6 +127,34 @@ nav .menu a{
     border-radius: 50%;
     margin-bottom: 12px;
 }
+.second-brain{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    max-width: auto;
+}
+.second-brain h5{
+    color: green;
+    padding-bottom: 20px;
+}
+.second-brain ul{
+    color: black;
+    font-weight: bold;
+    list-style-type: none;
+    padding-top: 20px;
+}
+.second-brain li{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.second-brain h1{
+    padding-bottom: 20px;
+}
+
+
+
 
 
 
