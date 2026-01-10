@@ -15,11 +15,10 @@ header{
     padding-top: 16px;
     padding-left: 50px;
     padding-right: 50px;
-    
 }
 
 nav{
-    width: 71%;
+    width: 60%;
     max-width: 1140px;
     margin: 0px auto;
     display: flex;
@@ -170,13 +169,18 @@ nav .menu a{
 }
 .Social-links{
     text-align: right;
+    padding-right: 160px;
+    padding-top: 30px;
 }
 .Social-links h5{
     font-weight: 400;
     margin-top: 16px;
+    padding-bottom: 12px;
 }
 .footer-logo{
     margin-top: 15px;
+    padding-left: 160px;
+    padding-top: 30px;
 }
 
 .copy-right{
@@ -189,6 +193,32 @@ nav .menu a{
 .btn:hover .btn2:hover{
     transform: translate(-3.5px);
 }
+.early-access{
+    margin:0px auto;
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content:center;
+    align-items:center;
+    text-align: center;
+    width: 100%;
+    list-style-type: none;
+    min-height: 600px;
+    background-color:#F7F6F2;
+}
+.early-access-content p{
+    color: black;
+}
+.early-access-content h1{
+    padding-bottom: 20px;
+}
+.early-access-btn{
+    padding-top: 30px;
+}
+.cta{
+    padding-top: 20px;
+}
+
 
 
 
